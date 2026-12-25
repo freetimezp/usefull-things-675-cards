@@ -9,3 +9,117 @@
 a {
     text-decoration: none;
 }
+
+body {
+    background: #141414;
+}
+
+section {
+    width: 100%;
+    padding: 100px 0;
+}
+
+.container {
+    width: 1200px;
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.row {
+    display: flex;
+}
+
+.column {
+    position: relative;
+    width: 400px;
+    transition: 0.5s;
+}
+
+.column .box {
+    position: relative;
+    margin: 0 auto;
+    padding: 20px;
+
+    width: 320px;
+    min-height: 500px;
+
+    background: linear-gradient(0deg, #202022, #141414);
+    text-align: center;
+
+    border: 3px solid #ffc98e;
+
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+
+    border-bottom-left-radius: 150px;
+    border-bottom-right-radius: 150px;
+
+    box-shadow:
+        0 0 0 6px #323232,
+        0 0 0 10px #ffc98e,
+        0 0 0 20px #323232,
+        0 10px 150px rgba(0, 0, 0, 0.1);
+
+    overflow: hidden;
+}
+
+.column .box::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 50%;
+    height: 100%;
+
+    background: rgba(255, 255, 255, 0.1);
+    pointer-events: none;
+}
+
+.column .box .title .fas {
+    margin-top: 20px;
+
+    color: #ffc98e;
+    font-size: 60px;
+}
+
+.column .box .title h2 {
+    margin: 20px 0 0;
+    color: #fff;
+}
+
+.column .box .price h4 {
+    margin: 10px 0;
+    font-size: 60px;
+    color: #ffc98e;
+}
+
+.column .box .option ul {
+    margin: 20px 0;
+}
+
+.column .box .option ul li {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    color: #d4d1d1;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.5);
+}
+
+.column .box .option ul li .fas {
+    color: #fff;
+}
+
+.column .box .btn {
+    padding: 10px 20px;
+    color: #fff;
+
+    border: 1px solid #fff;
+    border-radius: 20px;
+}
